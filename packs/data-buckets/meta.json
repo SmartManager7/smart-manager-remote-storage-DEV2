@@ -1,5 +1,15 @@
 [
     {
+        "id": "d830c3a2-ff4a-4714-b397-746512c74bb5",
+        "name": "1",
+        "remoteBaseUrl": "https://github.com/SmartManager7/smart-manager-remote-storage-DEV2",
+        "remotePath": "packs/data-buckets/096bef40-141f-4608-ae0e-bd134d5c678c.zip",
+        "version": "2253e1aa-f32a-4e92-9e58-8b92ee474cf4",
+        "itemsVersions": {
+            "79d91d16-32d7-443f-a334-bb33bda74f8e": "f8cf37eb-2b66-4653-8267-9b1fd6069c49"
+        }
+    },
+    {
         "id": "0960c119-9788-4087-b5d8-8954ce16a3aa",
         "name": "DB Group 1",
         "remoteBaseUrl": "https://github.com/SmartManager7/smart-manager-remote-storage-DEV2",

@@ -1,0 +1,13 @@
+[
+    {
+        "id": "e2533bc9-0ca4-4e80-8c2e-2c565e1a163c",
+        "name": "ZZ Labels",
+        "remoteBaseUrl": "https://github.com/SmartManager7/smart-manager-remote-storage-DEV2",
+        "remotePath": "packs/labels/30e49190-3b40-40dc-8da7-82051da90dce.zip",
+        "version": "58beabc3-c701-4d89-9956-6c29f5c7d9ec",
+        "remoteDependencies": null,
+        "itemsVersions": {
+            "869705a8-6255-4157-9573-b487852d0661": "bbe33ba2-e08c-41e1-9034-311cbaf93c54"
+        }
+    }
+]
